@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1> search and replace</h1>
+    <p id="res1"></p>
+    <p id="res2"></p>
+    <script>
+        var text = "welcome to my class"
+        var pos = text.search("class")
+        document.getElementById("res2").innerHTML = "position of to is" + pos;
+        var text1 = text.replace("my", "coding")
+        document.getElementById("res2").innerHTML = text1;
+    </script>
+</body>
+
+</html>
